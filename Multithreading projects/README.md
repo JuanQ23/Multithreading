@@ -1,6 +1,6 @@
 ﻿# Multithreading Projects
 
-This folder contains Python examples that use threads for concurrent tasks.
+This folder contains Python and c++ examples that use threads for concurrent tasks.
 
 ## Projects
 
@@ -15,7 +15,3 @@ python "Multithreading projects/Sensor_logger/sensor_logger.py"
 ```
 
 The project uses only the Python standard library. See its README for behavior and project-specific details.
-
-## Adding a project
-
-Create a subfolder for each example, include its source and a project-level README, then add a link and short description to this page.
