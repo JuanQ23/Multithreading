@@ -1,42 +1,24 @@
-# Multithreading Practice Projects
+﻿# Multithreading and Multiprocessing Projects
 
-A small Python project for practicing multithreading with simulated sensor
-readings.
+A collection of small Python projects for learning and comparing concurrency techniques, including threads and processes.
 
-## What it does
+## Repository layout
 
-The program creates temperature, humidity, and pressure sensors. runs 
-and reads them through 5 iterations. Then reads them again using multithreading.
+- [`Multithreading projects/`](Multithreading%20projects/README.md) — multithreading examples. The current project is [Sensor_logger](Multithreading%20projects/Sensor_logger/README.md), which compares sequential and threaded simulated sensor reads.
+- [`Multiprocessing projects/`](Multiprocessing%20projects/README.md) — reserved for multiprocessing examples; no projects have been added yet.
 
-## Run it
+## Getting started
 
-Requires Python 3.8 or newer. No third-party packages are needed.
+Install Python 3.8 or newer. The current sensor logger uses only Python's standard library, so it needs no package installation.
+
+From the repository root, run:
 
 ```powershell
-python sensor_logger.py
+python "Multithreading projects/Sensor_logger/sensor_logger.py"
 ```
 
-Each reading batch runs the sensor reads in parallel and prints the returned
-values after all of them finish.
+The script performs five sequential batches and five threaded batches. Sensor delays are randomized, so output and run time vary from run to run.
 
-## Future improvements
+## Adding a project
 
-- Add timestamps to each sensor reading.
-- Save readings to a CSV file.
-- Handle sensor failures and retry unsuccessful reads.
-- Let the user choose the number of readings and the delay.
-- Add unit tests for the sensor and result collection.
-- Compare threaded sensor reads with sequential reads.
-
-## Future multithreading project ideas
-
-- **Parallel file search:** Search a folder of log files for a phrase, with
-  separate threads handling different files.
-- **Multithreaded image resizer:** Resize a batch of images concurrently and
-  save the results to an output folder.
-- **Download manager:** Download several files concurrently and show each
-  download's progress and result.
-- **Background task queue:** Put jobs in a queue and have a fixed number of
-  worker threads process them safely.
-- **Live sensor dashboard:** Collect simulated readings in worker threads while
-  another part of the program displays the latest values.
+Place each example in the appropriate topic folder and add a project-level `README.md` with its purpose, requirements, and run command. Update that folder's README to include the new project.
