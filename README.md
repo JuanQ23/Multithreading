@@ -5,9 +5,8 @@ readings.
 
 ## What it does
 
-The program creates temperature, humidity, and pressure sensors. It reads them
-concurrently with `ThreadPoolExecutor` and retrieves each reading from its
-`Future` by calling `future.result()`.
+The program creates temperature, humidity, and pressure sensors. runs 
+and reads them through 5 iterations. Then reads them again using multithreading.
 
 ## Run it
 
@@ -31,8 +30,6 @@ values after all of them finish.
 
 ## Future multithreading project ideas
 
-- **Concurrent website checker:** Check whether a list of websites is online at
-  the same time and report each response time.
 - **Parallel file search:** Search a folder of log files for a phrase, with
   separate threads handling different files.
 - **Multithreaded image resizer:** Resize a batch of images concurrently and
